@@ -178,6 +178,6 @@ target/cucumber.json
 
 ## Autor
 
-Martin Huaman
+Jorge Martin Huaman Quispe
 
 QA Automation Engineer
